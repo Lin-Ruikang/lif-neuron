@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+A 2-bit leaky integrate-and-fire neuron shown on a VGA screen. Each press of button 0 adds one unit of charge, drawn as water in a bucket. With no input the level leaks down one step about every half second. A press when the bucket is full makes the neuron fire: the screen flashes yellow and the level resets to zero. The button passes through a two-flip-flop synchronizer.
 
 ## How to test
 
-Explain how to use your project
+Connect a TinyVGA Pmod and a monitor. Press button 0 (ui_in[0]) four times quickly: the bucket fills and the screen flashes yellow. Press slowly and the bucket leaks before it fills, so the neuron never fires.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+TinyVGA Pmod connected to the output pins, and a VGA monitor.
